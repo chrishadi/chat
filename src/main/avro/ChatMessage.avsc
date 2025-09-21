@@ -1,0 +1,9 @@
+{
+  "type": "record",
+  "name": "ChatMessage",
+  "namespace": "com.example.chat.avro",
+  "fields": [
+    {"name": "sender", "type": "string"},
+    {"name": "text", "type": "string"}
+  ]
+}
